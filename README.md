@@ -1,4 +1,4 @@
-Netflix Content-Based Recommendation System
+**Netflix Content-Based Recommendation System**
 
 
 Project Overview
@@ -14,3 +14,5 @@ Technical Implementation
 Tools & Libraries
 
 • Python, pandas, scikit-learn, NLTK, Jupyter Notebook
+
+• Read the Full Technical Report (PDF)](./Case_Study_Report-Data_Mining_for_Netflix_Personalisation.pdf)**
